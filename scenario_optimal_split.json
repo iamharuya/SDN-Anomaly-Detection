@@ -1,0 +1,44 @@
+{
+  "attack_windows": [
+    {
+      "start": 10,
+      "end": 20,
+      "type": "syn_flood",
+      "target": "10.0.0.1",
+      "host": "h2"
+    },
+    {
+      "start": 25,
+      "end": 35,
+      "type": "udp_flood_p53",
+      "target": "10.0.0.1",
+      "host": "h3"
+    },
+    {
+      "start": 40,
+      "end": 50,
+      "type": "slowloris",
+      "target": "10.0.0.1",
+      "host": "h4"
+    },
+    {
+      "start": 55,
+      "end": 65,
+      "type": "syn_flood",
+      "target": "10.0.0.1",
+      "host": "h6"
+    }
+  ],
+  "energy_kgco2": 0.0003338678045558201,
+  "cpu_before": 6.1,
+  "cpu_after": 3.5,
+  "mem_before": 77.6,
+  "mem_after": 77.4,
+  "phases": {
+    "benign_warmup_s": 10,
+    "attack_total_s": 50,
+    "benign_cooldown_s": 0
+  },
+  "pcap_max_pkts": 80000,
+  "pcap_filter": "ip and ( tcp or udp or icmp ) and not port 22"
+}

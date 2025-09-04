@@ -1,0 +1,89 @@
+{
+  "features": [
+    "pkt_count",
+    "byte_count",
+    "duration",
+    "iat_mean",
+    "iat_std",
+    "tcp_syn",
+    "tcp_fin",
+    "tcp_rst",
+    "syn_finrst_ratio"
+  ],
+  "label_mapping": {
+    "Normal": 0,
+    "Abnormal": 1
+  },
+  "rf_metrics": {
+    "accuracy": 0.6482412060301508,
+    "precision": 0.6773934030571199,
+    "recall": 0.8411588411588412,
+    "f1": 0.750445632798574,
+    "FPR": 0.6785109983068046,
+    "FNR": 0.15884115884100017,
+    "classification_report": {
+      "Normal": {
+        "precision": 0.5444126074498568,
+        "recall": 0.32148900169204736,
+        "f1-score": 0.4042553191489362,
+        "support": 591.0
+      },
+      "Abnormal": {
+        "precision": 0.6773934030571199,
+        "recall": 0.8411588411588412,
+        "f1-score": 0.750445632798574,
+        "support": 1001.0
+      },
+      "accuracy": 0.6482412060301508,
+      "macro avg": {
+        "precision": 0.6109030052534883,
+        "recall": 0.5813239214254443,
+        "f1-score": 0.5773504759737551,
+        "support": 1592.0
+      },
+      "weighted avg": {
+        "precision": 0.6280267886074387,
+        "recall": 0.6482412060301508,
+        "f1-score": 0.621929002542961,
+        "support": 1592.0
+      }
+    }
+  },
+  "xgb_metrics": {
+    "accuracy": 0.6538944723618091,
+    "precision": 0.6811594202898551,
+    "recall": 0.8451548451548452,
+    "f1": 0.7543468568880964,
+    "FPR": 0.670050761420186,
+    "FNR": 0.15484515484500017,
+    "classification_report": {
+      "Normal": {
+        "precision": 0.5571428571428572,
+        "recall": 0.3299492385786802,
+        "f1-score": 0.4144527098831031,
+        "support": 591.0
+      },
+      "Abnormal": {
+        "precision": 0.6811594202898551,
+        "recall": 0.8451548451548452,
+        "f1-score": 0.7543468568880964,
+        "support": 1001.0
+      },
+      "accuracy": 0.6538944723618091,
+      "macro avg": {
+        "precision": 0.6191511387163562,
+        "recall": 0.5875520418667627,
+        "f1-score": 0.5843997833855998,
+        "support": 1592.0
+      },
+      "weighted avg": {
+        "precision": 0.6351206082170688,
+        "recall": 0.6538944723618091,
+        "f1-score": 0.6281675598529513,
+        "support": 1592.0
+      }
+    }
+  },
+  "train_size": 4773,
+  "test_size": 1592
+}

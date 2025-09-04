@@ -1,0 +1,33 @@
+DETAILED ENERGY ANALYSIS
+==================================================
+
+Model: Random Forest Optimized
+  Energy: 0.000004 kg CO2
+  Accuracy: 0.9741
+  Throughput: 0.50 detections/sec
+  Energy Efficiency: 226707.11 detections/kg CO2
+  Detections per Watt: 2.27e+02
+  Energy per Detection: 4.41e-06 kg CO2
+  Avg CPU: 2.4%
+  Avg Memory: 75.3%
+
+Model: XGBoost Optimized
+  Energy: 0.000004 kg CO2
+  Accuracy: 0.9741
+  Throughput: 0.50 detections/sec
+  Energy Efficiency: 226770.75 detections/kg CO2
+  Detections per Watt: 2.27e+02
+  Energy per Detection: 4.41e-06 kg CO2
+  Avg CPU: 3.0%
+  Avg Memory: 75.1%
+
+Model: Rule-based
+  Energy: 0.000004 kg CO2
+  Accuracy: 0.4560
+  Throughput: 0.50 detections/sec
+  Energy Efficiency: 226849.48 detections/kg CO2
+  Detections per Watt: 2.27e+02
+  Energy per Detection: 4.41e-06 kg CO2
+  Avg CPU: 2.2%
+  Avg Memory: 75.1%
+

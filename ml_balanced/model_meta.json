@@ -1,0 +1,99 @@
+{
+  "features": [
+    "pkt_count",
+    "byte_count",
+    "duration",
+    "iat_mean",
+    "iat_std",
+    "tcp_syn",
+    "tcp_fin",
+    "tcp_rst",
+    "syn_finrst_ratio",
+    "bytes_per_packet",
+    "packets_per_second",
+    "packet_size_variance",
+    "burstiness",
+    "tcp_flag_diversity",
+    "syn_ratio",
+    "fin_rst_ratio",
+    "connection_density",
+    "timing_regularity",
+    "flow_complexity"
+  ],
+  "label_mapping": {
+    "Normal": 0,
+    "Abnormal": 1
+  },
+  "rf_metrics": {
+    "accuracy": 0.9740932642487047,
+    "precision": 1.0,
+    "recall": 0.9305555555555556,
+    "f1": 0.9640287769784173,
+    "FPR": 0.0,
+    "FNR": 0.06944444444347994,
+    "classification_report": {
+      "Normal": {
+        "precision": 0.9603174603174603,
+        "recall": 1.0,
+        "f1-score": 0.9797570850202428,
+        "support": 121
+      },
+      "Abnormal": {
+        "precision": 1.0,
+        "recall": 0.9305555555555556,
+        "f1-score": 0.9640287769784173,
+        "support": 72
+      },
+      "accuracy": 0.9740932642487047,
+      "macro avg": {
+        "precision": 0.9801587301587302,
+        "recall": 0.9652777777777778,
+        "f1-score": 0.97189293099933,
+        "support": 193
+      },
+      "weighted avg": {
+        "precision": 0.9751213093182006,
+        "recall": 0.9740932642487047,
+        "f1-score": 0.9738895296885773,
+        "support": 193
+      }
+    }
+  },
+  "xgb_metrics": {
+    "accuracy": 0.9740932642487047,
+    "precision": 1.0,
+    "recall": 0.9305555555555556,
+    "f1": 0.9640287769784173,
+    "FPR": 0.0,
+    "FNR": 0.06944444444347994,
+    "classification_report": {
+      "Normal": {
+        "precision": 0.9603174603174603,
+        "recall": 1.0,
+        "f1-score": 0.9797570850202428,
+        "support": 121
+      },
+      "Abnormal": {
+        "precision": 1.0,
+        "recall": 0.9305555555555556,
+        "f1-score": 0.9640287769784173,
+        "support": 72
+      },
+      "accuracy": 0.9740932642487047,
+      "macro avg": {
+        "precision": 0.9801587301587302,
+        "recall": 0.9652777777777778,
+        "f1-score": 0.97189293099933,
+        "support": 193
+      },
+      "weighted avg": {
+        "precision": 0.9751213093182006,
+        "recall": 0.9740932642487047,
+        "f1-score": 0.9738895296885773,
+        "support": 193
+      }
+    }
+  },
+  "train_size": 579,
+  "test_size": 193
+}

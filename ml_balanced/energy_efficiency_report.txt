@@ -1,0 +1,47 @@
+============================================================
+ENERGY CONSUMPTION COMPARISON REPORT
+============================================================
+
+APPROACHES COMPARED:
+------------------------------
+• Random Forest Optimized_inference:
+  - Energy Efficiency: 226707.11 detections/kg CO2
+  - Throughput: 0.50 detections/sec
+  - Total Energy: 0.000004 kg CO2
+  - Avg CPU: 2.4%
+  - Avg Memory: 75.3%
+
+• XGBoost Optimized_inference:
+  - Energy Efficiency: 226770.75 detections/kg CO2
+  - Throughput: 0.50 detections/sec
+  - Total Energy: 0.000004 kg CO2
+  - Avg CPU: 3.0%
+  - Avg Memory: 75.1%
+
+• Rule-based_inference:
+  - Energy Efficiency: 226849.48 detections/kg CO2
+  - Throughput: 0.50 detections/sec
+  - Total Energy: 0.000004 kg CO2
+  - Avg CPU: 2.2%
+  - Avg Memory: 75.1%
+
+PERFORMANCE LEADERS:
+------------------------------
+• Best Energy Efficiency: Rule-based_inference
+• Best Throughput: XGBoost Optimized_inference
+
+ENERGY VS PERFORMANCE TRADE-OFFS:
+------------------------------
+• Random Forest Optimized_inference:
+  - Harmonic Mean (Efficiency + Throughput): 0.999
+  - Energy per Detection: 4.41e-06 kg CO2
+
+• XGBoost Optimized_inference:
+  - Harmonic Mean (Efficiency + Throughput): 1.000
+  - Energy per Detection: 4.41e-06 kg CO2
+
+• Rule-based_inference:
+  - Harmonic Mean (Efficiency + Throughput): 0.999
+  - Energy per Detection: 4.41e-06 kg CO2
+
+============================================================
