@@ -3,64 +3,60 @@ COMPREHENSIVE ML MODEL EVALUATION REPORT
 
 DATASET INFORMATION:
 ------------------------------
-Total Features: 19
-Feature List: pkt_count, byte_count, duration, iat_mean, iat_std, tcp_syn, tcp_fin, tcp_rst, syn_finrst_ratio, bytes_per_packet, packets_per_second, packet_size_variance, burstiness, tcp_flag_diversity, syn_ratio, fin_rst_ratio, connection_density, timing_regularity, flow_complexity
+Total Features: 9
+Feature List: pkt_count, byte_count, duration, iat_mean, iat_std, tcp_syn, tcp_fin, tcp_rst, syn_finrst_ratio
 
 MODEL PERFORMANCE SUMMARY:
 ------------------------------
 
 Random Forest Performance:
-  Test Accuracy: 0.9741
-  Test Precision: 1.0000
-  Test Recall: 0.9306
-  Test F1 Score: 0.9640
-  False Positive Rate: 0.0000
-  False Negative Rate: 0.0694
-  Cross-validation F1: 0.9520 (±0.0253)
+  Test Accuracy: 0.9340
+  Test Precision: 0.9831
+  Test Recall: 0.8962
+  Test F1 Score: 0.9376
+  False Positive Rate: 0.0190
+  False Negative Rate: 0.1038
+  Cross-validation F1: 0.9269 (±0.0121)
 
 XGBoost Performance:
-  Test Accuracy: 0.9741
-  Test Precision: 1.0000
-  Test Recall: 0.9306
-  Test F1 Score: 0.9640
-  False Positive Rate: 0.0000
-  False Negative Rate: 0.0694
-  Cross-validation F1: 0.9520 (±0.0253)
+  Test Accuracy: 0.9298
+  Test Precision: 0.9595
+  Test Recall: 0.9115
+  Test F1 Score: 0.9349
+  False Positive Rate: 0.0476
+  False Negative Rate: 0.0885
+  Cross-validation F1: 0.9263 (±0.0071)
 
 Rule-based Baseline Performance:
-  Test Accuracy: 0.4560
-  Test Precision: 0.3878
-  Test Recall: 0.7917
-  Test F1 Score: 0.5205
-  False Positive Rate: 0.7438
-  False Negative Rate: 0.2083
+  Test Accuracy: 0.5064
+  Test Precision: 0.5446
+  Test Recall: 0.6577
+  Test F1 Score: 0.5958
+  False Positive Rate: 0.6810
+  False Negative Rate: 0.3423
 
 MODEL COMPARISON:
 ------------------------------
 
 Random Forest vs Rule-based Improvement:
-  Accuracy Improvement: +113.64%
-  Precision Improvement: +157.89%
-  Recall Improvement: +17.54%
-  F1 Score Improvement: +85.20%
-  Overall Improvement: +93.57%
+  Accuracy Improvement: +84.45%
+  Precision Improvement: +80.53%
+  Recall Improvement: +36.26%
+  F1 Score Improvement: +57.37%
+  Overall Improvement: +64.65%
 
 XGBoost vs Rule-based Improvement:
-  Accuracy Improvement: +113.64%
-  Precision Improvement: +157.89%
-  Recall Improvement: +17.54%
-  F1 Score Improvement: +85.20%
-  Overall Improvement: +93.57%
+  Accuracy Improvement: +83.61%
+  Precision Improvement: +76.19%
+  Recall Improvement: +38.60%
+  F1 Score Improvement: +56.91%
+  Overall Improvement: +63.83%
 
 RECOMMENDATIONS:
 ------------------------------
-• XGBoost shows better F1 score performance
+• Random Forest shows better F1 score performance
 • Recommended for deployment if precision/recall balance is critical
-• Both models achieve zero false positive rate
-• Suitable for applications where false alarms are costly
-• Both models achieve high recall (>90%)
-• Good for detecting most anomalies
 
-• Both models show 93.6% improvement over rule-based
+• Both models show 64.7% improvement over rule-based
 • Enhanced feature engineering significantly improved performance
 • Hyperparameter optimization helped achieve optimal model parameters

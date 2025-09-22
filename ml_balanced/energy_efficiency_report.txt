@@ -5,43 +5,43 @@ ENERGY CONSUMPTION COMPARISON REPORT
 APPROACHES COMPARED:
 ------------------------------
 • Random Forest Optimized_inference:
-  - Energy Efficiency: 226707.11 detections/kg CO2
+  - Energy Efficiency: 719684.56 detections/kg CO2
   - Throughput: 0.50 detections/sec
-  - Total Energy: 0.000004 kg CO2
-  - Avg CPU: 2.4%
-  - Avg Memory: 75.3%
+  - Total Energy: 0.000001 kg CO2
+  - Avg CPU: 25.5%
+  - Avg Memory: 77.0%
 
 • XGBoost Optimized_inference:
-  - Energy Efficiency: 226770.75 detections/kg CO2
-  - Throughput: 0.50 detections/sec
-  - Total Energy: 0.000004 kg CO2
-  - Avg CPU: 3.0%
-  - Avg Memory: 75.1%
+  - Energy Efficiency: 804045.19 detections/kg CO2
+  - Throughput: 0.49 detections/sec
+  - Total Energy: 0.000001 kg CO2
+  - Avg CPU: 35.9%
+  - Avg Memory: 76.5%
 
 • Rule-based_inference:
-  - Energy Efficiency: 226849.48 detections/kg CO2
-  - Throughput: 0.50 detections/sec
-  - Total Energy: 0.000004 kg CO2
-  - Avg CPU: 2.2%
-  - Avg Memory: 75.1%
+  - Energy Efficiency: 804280.70 detections/kg CO2
+  - Throughput: 0.49 detections/sec
+  - Total Energy: 0.000001 kg CO2
+  - Avg CPU: 29.8%
+  - Avg Memory: 76.7%
 
 PERFORMANCE LEADERS:
 ------------------------------
 • Best Energy Efficiency: Rule-based_inference
-• Best Throughput: XGBoost Optimized_inference
+• Best Throughput: Random Forest Optimized_inference
 
 ENERGY VS PERFORMANCE TRADE-OFFS:
 ------------------------------
 • Random Forest Optimized_inference:
-  - Harmonic Mean (Efficiency + Throughput): 0.999
-  - Energy per Detection: 4.41e-06 kg CO2
+  - Harmonic Mean (Efficiency + Throughput): 0.944
+  - Energy per Detection: 1.39e-06 kg CO2
 
 • XGBoost Optimized_inference:
-  - Harmonic Mean (Efficiency + Throughput): 1.000
-  - Energy per Detection: 4.41e-06 kg CO2
+  - Harmonic Mean (Efficiency + Throughput): 0.998
+  - Energy per Detection: 1.24e-06 kg CO2
 
 • Rule-based_inference:
-  - Harmonic Mean (Efficiency + Throughput): 0.999
-  - Energy per Detection: 4.41e-06 kg CO2
+  - Harmonic Mean (Efficiency + Throughput): 0.995
+  - Energy per Detection: 1.24e-06 kg CO2
 
 ============================================================
