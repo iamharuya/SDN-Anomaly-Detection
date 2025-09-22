@@ -8,92 +8,82 @@
     "tcp_syn",
     "tcp_fin",
     "tcp_rst",
-    "syn_finrst_ratio",
-    "bytes_per_packet",
-    "packets_per_second",
-    "packet_size_variance",
-    "burstiness",
-    "tcp_flag_diversity",
-    "syn_ratio",
-    "fin_rst_ratio",
-    "connection_density",
-    "timing_regularity",
-    "flow_complexity"
+    "syn_finrst_ratio"
   ],
   "label_mapping": {
     "Normal": 0,
     "Abnormal": 1
   },
   "rf_metrics": {
-    "accuracy": 0.9740932642487047,
-    "precision": 1.0,
-    "recall": 0.9305555555555556,
-    "f1": 0.9640287769784173,
-    "FPR": 0.0,
-    "FNR": 0.06944444444347994,
+    "accuracy": 0.9340425531914893,
+    "precision": 0.9831223628691983,
+    "recall": 0.8961538461538462,
+    "f1": 0.9376257545271629,
+    "FPR": 0.019047619047528344,
+    "FNR": 0.10384615384575444,
     "classification_report": {
       "Normal": {
-        "precision": 0.9603174603174603,
-        "recall": 1.0,
-        "f1-score": 0.9797570850202428,
-        "support": 121
+        "precision": 0.8841201716738197,
+        "recall": 0.9809523809523809,
+        "f1-score": 0.9300225733634311,
+        "support": 210.0
       },
       "Abnormal": {
-        "precision": 1.0,
-        "recall": 0.9305555555555556,
-        "f1-score": 0.9640287769784173,
-        "support": 72
+        "precision": 0.9831223628691983,
+        "recall": 0.8961538461538462,
+        "f1-score": 0.9376257545271629,
+        "support": 260.0
       },
-      "accuracy": 0.9740932642487047,
+      "accuracy": 0.9340425531914893,
       "macro avg": {
-        "precision": 0.9801587301587302,
-        "recall": 0.9652777777777778,
-        "f1-score": 0.97189293099933,
-        "support": 193
+        "precision": 0.933621267271509,
+        "recall": 0.9385531135531135,
+        "f1-score": 0.933824163945297,
+        "support": 470.0
       },
       "weighted avg": {
-        "precision": 0.9751213093182006,
-        "recall": 0.9740932642487047,
-        "f1-score": 0.9738895296885773,
-        "support": 193
+        "precision": 0.9388873412712632,
+        "recall": 0.9340425531914893,
+        "f1-score": 0.9342285884752828,
+        "support": 470.0
       }
     }
   },
   "xgb_metrics": {
-    "accuracy": 0.9740932642487047,
-    "precision": 1.0,
-    "recall": 0.9305555555555556,
-    "f1": 0.9640287769784173,
-    "FPR": 0.0,
-    "FNR": 0.06944444444347994,
+    "accuracy": 0.9297872340425531,
+    "precision": 0.9595141700404858,
+    "recall": 0.9115384615384615,
+    "f1": 0.9349112426035503,
+    "FPR": 0.04761904761882087,
+    "FNR": 0.08846153846119822,
     "classification_report": {
       "Normal": {
-        "precision": 0.9603174603174603,
-        "recall": 1.0,
-        "f1-score": 0.9797570850202428,
-        "support": 121
+        "precision": 0.8968609865470852,
+        "recall": 0.9523809523809523,
+        "f1-score": 0.9237875288683602,
+        "support": 210.0
       },
       "Abnormal": {
-        "precision": 1.0,
-        "recall": 0.9305555555555556,
-        "f1-score": 0.9640287769784173,
-        "support": 72
+        "precision": 0.9595141700404858,
+        "recall": 0.9115384615384615,
+        "f1-score": 0.9349112426035503,
+        "support": 260.0
       },
-      "accuracy": 0.9740932642487047,
+      "accuracy": 0.9297872340425531,
       "macro avg": {
-        "precision": 0.9801587301587302,
-        "recall": 0.9652777777777778,
-        "f1-score": 0.97189293099933,
-        "support": 193
+        "precision": 0.9281875782937855,
+        "recall": 0.931959706959707,
+        "f1-score": 0.9293493857359553,
+        "support": 470.0
       },
       "weighted avg": {
-        "precision": 0.9751213093182006,
-        "recall": 0.9740932642487047,
-        "f1-score": 0.9738895296885773,
-        "support": 193
+        "precision": 0.9315201944370515,
+        "recall": 0.9297872340425531,
+        "f1-score": 0.9299410726367632,
+        "support": 470.0
       }
     }
   },
-  "train_size": 579,
-  "test_size": 193
+  "train_size": 1410,
+  "test_size": 470
 }
