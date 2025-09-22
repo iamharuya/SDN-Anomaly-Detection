@@ -1,51 +1,30 @@
 {
   "attack_windows": [
     {
-      "start": 1756271011.3104668,
-      "end": 1756271020.331303,
+      "start": 1758555487.5713794,
+      "end": 1758555492.5936966,
       "type": "syn_flood",
       "target": "10.0.0.1",
       "host": "h2"
     },
     {
-      "start": 1756271020.3313303,
-      "end": 1756271029.3487575,
+      "start": 1758555492.5937245,
+      "end": 1758555497.6188202,
       "type": "udp_flood_p53",
       "target": "10.0.0.1",
       "host": "h3"
-    },
-    {
-      "start": 1756271029.3487775,
-      "end": 1756271038.3691385,
-      "type": "slowloris",
-      "target": "10.0.0.1",
-      "host": "h4"
-    },
-    {
-      "start": 1756271038.3691573,
-      "end": 1756271047.386116,
-      "type": "syn_flood",
-      "target": "10.0.0.1",
-      "host": "h6"
-    },
-    {
-      "start": 1756271047.386131,
-      "end": 1756271056.4038165,
-      "type": "udp_flood_p123",
-      "target": "10.0.0.1",
-      "host": "h7"
     }
   ],
-  "energy_kgco2": 0.0003338678045558201,
-  "cpu_before": 6.1,
-  "cpu_after": 3.5,
-  "mem_before": 77.6,
-  "mem_after": 77.4,
+  "energy_kgco2": 3.709690908118893e-05,
+  "cpu_before": 0.0,
+  "cpu_after": 68.4,
+  "mem_before": 69.5,
+  "mem_after": 70.2,
   "phases": {
-    "benign_warmup_s": 6,
-    "attack_total_s": 28,
-    "benign_cooldown_s": 6
+    "benign_warmup_s": 10,
+    "attack_total_s": 20,
+    "benign_cooldown_s": 20
   },
-  "pcap_max_pkts": 80000,
+  "pcap_max_pkts": 40000,
   "pcap_filter": "ip and ( tcp or udp or icmp ) and not port 22"
 }
